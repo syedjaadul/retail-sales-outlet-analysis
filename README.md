@@ -47,7 +47,9 @@ This personal portfolio project explores retail sales across product categories,
 Microsoft Power BI Desktop, KPI reporting, data visualization, slicers, segmentation, comparative analysis and business reporting.
 
 ## Dashboard Preview
-The dashboard image will be added to this repository.
+[View the Retail Sales & Outlet Performance dashboard (PDF)](./Retail_Sales_Outlet_Analysis.pdf)
+
+The PDF is a static export of the interactive Power BI report.
 
 ## Data and Limitations
 This is a personal practice project documented from the exported dashboard. The original dataset and PBIX file are pending upload. Underlying calculations, transformations and the definition of the quantity metric have not been independently verified. The duplicate Outlet Size slicer label should be checked in the original report.
